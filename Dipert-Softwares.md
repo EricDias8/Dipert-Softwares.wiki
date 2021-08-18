@@ -9,4 +9,3 @@
 > * -Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie
 > * -Conhecimento em nada mas interessado em desenvolvimento de jogos, web e mobile
 > * -Entusiasta de Video Games, Filmes e Cultura Geek
-:
