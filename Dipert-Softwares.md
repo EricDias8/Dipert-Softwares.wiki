@@ -15,5 +15,5 @@
 
 > Enzo Ryo Maeda Kanbayashi 👍
 > * -Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie
-> * -Conhecimento Básico de Python e C 
-> * -Entusiasta de assuntos de Games e filmes.
+> * -Conhecimento básico de Python e C 
+> * -Entusiasta de Games e filmes.
