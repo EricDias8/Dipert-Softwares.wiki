@@ -5,7 +5,7 @@
 
 > Eric Felipeli César Dias Pereira 💀 
 > * -Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie
-> * -Conhecimento na Area de programaçao Mindstorms NXT(Comphaus) e em desenvolvimento de Jogos(Super Geeks)
+> * -Conhecimento Basico em Python e C++
 > * -Amante de Musica e Video Games
 
 > João Vitor Lima Lipert 😎 
