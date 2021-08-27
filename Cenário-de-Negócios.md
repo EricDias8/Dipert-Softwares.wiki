@@ -15,7 +15,7 @@
 
 
 # Análise PESTEL
-![](https://ibb.co/DGyG3FP)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/PESTEL.png?raw=true)
 
 # Fronteiras do negócio
 
