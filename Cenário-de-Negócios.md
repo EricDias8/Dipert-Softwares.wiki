@@ -9,7 +9,7 @@
 
 
 # Análise SWOT
-![](https://prnt.sc/1qm2os6)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Analise%20SWOT.png)
 
 
 
