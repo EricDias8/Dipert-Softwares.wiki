@@ -12,7 +12,7 @@
 
 
 # Análise PESTEL
-
+![](https://ibb.co/DGyG3FP)
 
 # Fronteiras do negócio
 
