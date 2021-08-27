@@ -9,6 +9,9 @@
 
 
 # Análise SWOT
+![](https://prnt.sc/1qm2os6)
+
+
 
 
 # Análise PESTEL
