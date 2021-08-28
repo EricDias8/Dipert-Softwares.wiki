@@ -1,12 +1,12 @@
 # Sobre Nós
->A Dipert Softwares é uma Empresa já reconhecida no mercado pelo seu Exclusivo e Avançado Antivírus que roda exclusivamente em nosso Pen-drive, para que seu Sistema Operacional não seja sobrecarregado enquanto usa o computador com toda a proteção necessária, lembrando que nossos pendrives são entregues em até 2 dias uteis na porta de sua casa.
+>A Dipert Softwares é uma Empresa já reconhecida no mercado pelo seu Exclusivo e Avançado Antivírus que conta com toda a proteção necessária para navegar na internet e fazer downloads sem sobrecarregar o sistema do seu Computador Pessoal ou notebook, O nosso antivírus é entregue sempre com rapidez, com a Aprovação da compra e envio de Chave de acesso em até 10 minutos para o cliente via E-mail, Lembrando que nosso Antivírus se instala na sua maquina com apenas com 1 clique e completamente configurado para uso imediato do Computador.
 
 # Integrantes
 
 > Eric Felipeli César Dias Pereira 💀 
 > * -Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie
-> * -Conhecimento Basico em Python e C++
-> * -Amante de Musica e Video Games
+> * -Conhecimento Básico em Python e C++
+> * -Amante de Musica e Vídeo Games
 
 > João Vitor Lima Lipert 😎 
 > * -Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie
