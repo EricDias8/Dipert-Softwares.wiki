@@ -21,6 +21,6 @@
 # Atividades do negócio
 
 
-# Fluxo das atividades
-https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-08-28_110008.png?raw=true
+# Fluxo das atividades através do Diagrama de Atividades
+https://github.com/EricDias8/Dipert-Softwares/blob/main/Diagrama%20de%20Atividades.png?raw=true
 
