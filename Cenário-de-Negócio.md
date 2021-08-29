@@ -1,9 +1,4 @@
-# Temas
-[O cenário de negócio](https://github.com/EricDias8/Dipert-Softwares/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio#o-cen%C3%A1rio-de-neg%C3%B3cio-e-suas-fronteiras-atrav%C3%A9s-da-analise-swot-e-pestel)
 
-[Atividades do negócio](https://github.com/EricDias8/Dipert-Softwares/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio#atividades-do-neg%C3%B3cio)
-
-[Fluxo das atividades](https://github.com/EricDias8/Dipert-Softwares/wiki/Cen%C3%A1rio-de-Neg%C3%B3cio#fluxo-das-atividades-atrav%C3%A9s-do-diagrama-de-atividades)
 
 # O Cenario em que se encontra
 
