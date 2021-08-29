@@ -13,8 +13,6 @@ Com o avanço da tecnologia de forma exponencial em diversas formas de nossa vid
 Realizamos Algumas analises sobre o Cenário de nossa empresa e nosso Diagrama de Atividade, que estão disponíveis Abaixo.
 
 
-# Analises SWOT e Pestel.
-
 
 # Análise SWOT
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Analise%20SWOT%20Definitva.png)
@@ -25,7 +23,7 @@ Realizamos Algumas analises sobre o Cenário de nossa empresa e nosso Diagrama d
 # Análise PESTEL
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/PESTEL.png?raw=true)
 
-# Atividades do negócio
+# Fronteiras Do Negócio
 
 
 # Fluxo das atividades através do Diagrama de Atividades
