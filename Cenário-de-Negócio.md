@@ -19,7 +19,16 @@ Realizamos Algumas analises sobre o Cenário de nossa empresa e nosso Diagrama d
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/PESTEL.png?raw=true)
 
 # Fronteiras Do Negócio
+Elementos 
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_239.png)
+
+Participação de Cada Elemento
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/image.png)
+
+Tabela de Atividades
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-08-29_225520.png)
+
+
 
 
 # Fluxo das atividades através do Diagrama de Atividades
