@@ -6,6 +6,7 @@
 # Hierarquia de processos
 
 # Casos de uso
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-09-19_154325.png?raw=true)
 
 # Dicionário
 
