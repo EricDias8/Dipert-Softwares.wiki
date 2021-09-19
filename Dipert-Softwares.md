@@ -9,7 +9,7 @@
 > * -Amante de Musica e Vídeo Games
 > * -https://github.com/EricDias8
 
-> João Vitor Lima Lipert 😎 
+> [GITHUB](https://github.com/Lipert1) 😎 
 > * -Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie
 > * -Conhecimento em nada mas interessado em desenvolvimento de jogos, web e mobile
 > * -Entusiasta de Video Games, Filmes e Cultura Geek
