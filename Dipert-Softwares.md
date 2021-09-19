@@ -13,7 +13,7 @@
 > * -Conhecimento em nada mas interessado em desenvolvimento de jogos, web e mobile
 > * -Entusiasta de Video Games, Filmes e Cultura Geek
 
-> Enzo Ryo Maeda Kanbayashi 👍
+> [Enzo Ryo Maeda Kanbayshi](https://github.com/enzomaeda1) 👍
 > * -Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie
 > * -Conhecimento básico de Python e C 
 > * -Entusiasta de Games e filmes.
