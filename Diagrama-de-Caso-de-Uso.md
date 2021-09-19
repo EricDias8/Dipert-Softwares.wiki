@@ -5,6 +5,7 @@
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-09-19_154845.png?raw=true)
 
 # Hierarquia de processos
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-09-19_155444.png?raw=true)
 
 # Casos de uso
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-09-19_154325.png?raw=true)
