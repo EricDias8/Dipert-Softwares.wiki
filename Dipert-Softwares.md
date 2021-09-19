@@ -3,11 +3,11 @@
 
 # Integrantes
 
-> Eric Felipeli César Dias Pereira 💀 
+> [Eric Felipeli César Dias Pereira](https://github.com/EricDias8) 💀 
 > * -Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie
 > * -Conhecimento Básico em Python e C++
 > * -Amante de Musica e Vídeo Games
-> * -https://github.com/EricDias8
+
 
 > [João Vitor Lima Lipert](https://github.com/Lipert1) 😎 
 > * -Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie
