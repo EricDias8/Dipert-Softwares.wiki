@@ -11,5 +11,6 @@
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-09-19_154325.png?raw=true)
 
 # Dicionário
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-09-19_155928.png?raw=true)
 
 
