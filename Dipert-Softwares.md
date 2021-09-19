@@ -7,6 +7,7 @@
 > * -Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie
 > * -Conhecimento Básico em Python e C++
 > * -Amante de Musica e Vídeo Games
+> * -https://github.com/EricDias8
 
 > João Vitor Lima Lipert 😎 
 > * -Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie
