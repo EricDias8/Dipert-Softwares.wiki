@@ -1,5 +1,5 @@
 # Diagrama de Caso de Uso
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-09-25_193900.png?raw=true)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-09-25_194053.png?raw=true)
 
 # Atores
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Atores2.png)
