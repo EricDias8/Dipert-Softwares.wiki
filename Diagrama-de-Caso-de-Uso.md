@@ -8,7 +8,7 @@
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Hierarquia%20dos%20processos%202.png)
 
 # Casos de uso
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-09-19_154325.png?raw=true)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Casos%20de%20Uso%20novo.png?raw=true)
 
 # Dicionário
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Dicionario%201%202.png)
