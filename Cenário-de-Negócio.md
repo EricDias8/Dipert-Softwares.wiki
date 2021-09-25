@@ -35,5 +35,5 @@ Tabela de Atividades
 
 
 # Fluxo das atividades através do Diagrama de Atividades
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Diagrama%20de%20Atividades.png?raw=true)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Diagrama%20de%20fluxo%20novo.png?raw=true)
 
