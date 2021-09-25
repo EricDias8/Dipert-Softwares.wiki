@@ -21,15 +21,15 @@ Realizamos Algumas analises sobre o Cenário de nossa empresa e nosso Diagrama d
 # Fronteiras Do Negócio
 Atores
 
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_239.png)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Atores%2022.png)
 
 Participação de Cada Ator
 
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/image.png)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Participaçao%202.png)
 
 Tabela de Atividades
 
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-08-29_225520.png)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/TAB%20PART%202.png)
 
 
 
