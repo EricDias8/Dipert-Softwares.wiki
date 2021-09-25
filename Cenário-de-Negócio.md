@@ -25,7 +25,7 @@ Atores
 
 Participação de Cada Ator
 
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/imagem_2021-09-25_192103.png?raw=true)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Participa%C3%A7%C3%A3o%202.png?raw=true)
 
 Tabela de Atividades
 
