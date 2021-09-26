@@ -29,12 +29,12 @@
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_276.png)
 
 # João Vitor Lima Lipert 
-## Compra do Produto
+## Cadastro do Cliente
 ### Descrição
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Tabela%20lipert%201.png)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_280.png)
 
 ### Fluxo Principal
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Tabela%20lipert%202.png)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_281.png)
 
 ### Fluxo alternativo
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Tabela%20lipert%203.png)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_282.png)
