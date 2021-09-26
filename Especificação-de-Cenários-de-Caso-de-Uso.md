@@ -1,5 +1,5 @@
 [Enzo Ryo Maeda Kanbayshi](https://github.com/EricDias8/Dipert-Softwares/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rios-de-Caso-de-Uso#pagamento-do-pedido)
-
+[João Vitor Lima Lipert](https://github.com/EricDias8/Dipert-Softwares/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rios-de-Caso-de-Uso#compra-do-produto)
 [Eric Felipeli César Dias Pereira](https://github.com/EricDias8/Dipert-Softwares/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rios-de-Caso-de-Uso#gera%C3%A7%C3%A3o-da-chave-do-produto)
 
 
