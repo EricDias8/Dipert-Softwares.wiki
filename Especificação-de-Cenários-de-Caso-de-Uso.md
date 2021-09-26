@@ -9,3 +9,14 @@
 ### Fluxo alternativo
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Cenario%20pagamento%202.png?raw=true)
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Cenario%20pagamento%203.png?raw=true)
+
+# Eric Felipeli César Dias Pereira
+## Geração da Chave do Produto
+### Descrição
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_273.png)
+
+### Fluxo Principal
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_274.png)
+
+### Fluxo alternativo
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_276.png)
