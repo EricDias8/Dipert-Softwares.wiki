@@ -1,2 +1,11 @@
 # Enzo Ryo Maeda Kanbayshi
 ## Pagamento do Pedido
+### Descrição
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Caso%20de%20pagamento.png?raw=true)
+
+### Fluxo Principal
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Cenario%20pagamento%201.png?raw=true)
+
+### Fluxo alternativo
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Cenario%20pagamento%202.png?raw=true)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Cenario%20pagamento%203.png?raw=true)
