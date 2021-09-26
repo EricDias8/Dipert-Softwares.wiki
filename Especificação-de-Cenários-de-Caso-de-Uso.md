@@ -20,3 +20,14 @@
 
 ### Fluxo alternativo
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_276.png)
+
+# João Vitor Lima Lipert 
+## Compra do Produto
+### Descrição
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Tabela%20lipert%201.png)
+
+### Fluxo Principal
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Tabela%20lipert%202.png)
+
+### Fluxo alternativo
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Tabela%20lipert%203.png)
