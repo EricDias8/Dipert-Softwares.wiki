@@ -3,3 +3,4 @@
 
 
 # Dicionário 
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_287.png)
