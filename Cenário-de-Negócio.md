@@ -29,7 +29,7 @@ Participação de Cada Ator
 
 Tabela de Atividades
 
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/TAB%20PART%202.png)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_286.png)
 
 
 
