@@ -5,11 +5,11 @@
 # Eric Felipeli César Dias Pereira
 ## Departamento de Product-key 
 
-### Fluxo Principal
+### Protótipo de tela para o Fluxo Principal
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Principal.gif)
 
-### Fluxo alternativo código invalido
+### Protótipo de tela para o Fluxo alternativo código invalido
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Alter-codigo-invalido.gif)
 
-### Fluxo alternativo chave gerada anulada
+### Protótipo de tela para o Fluxo alternativo chave gerada anulada
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/alter-chave-anulada.gif)
