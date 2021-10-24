@@ -1,6 +1,16 @@
 # Enzo Maeda
+## Cliente
 ### Caso de uso: Cadastro de email e pagamento 
+https://www.figma.com/file/k4sJ7shsBYrHe0sq6ckaCj/Dipert-Software?node-id=0%3A1
 
+### Fluxo principal cadastro de email e pagamento efetivado
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Fluxo%20principal.gif?raw=true)
+
+### Fluxo alternativo email invalido ou já cadastrado
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Fluxo%20alternativo%20email%20j%C3%A1%20cadastrado.gif?raw=true)
+
+### Fluxo alternativo dados do cartão inválidos
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Fluxo%20alternativo%20cartao%20invalido.gif?raw=true)
 
 # Eric Felipeli César Dias Pereira
 ## Departamento de Product-key 
