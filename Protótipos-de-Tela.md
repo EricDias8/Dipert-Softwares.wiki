@@ -31,7 +31,10 @@ https://github.com/EricDias8/Dipert-Softwares/blob/main/Esboço%20do%20Prototipo
 # João Vitor Lima Lipert
 ## Caso de uso: Aprovação do Pedido
 ### Fluxo Principal
+Índice de Pedidos.
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/dip/Vendas1.png)
+Aprovação do pedido.
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/dip/Vendas%202.png)
+Envio do código do pedido para o departamento de Product-Key.
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/dip/Vendas%203.png)
 
