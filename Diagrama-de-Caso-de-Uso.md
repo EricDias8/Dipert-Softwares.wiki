@@ -2,15 +2,49 @@
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Diagrama%20de%20caso%20de%20uso/Diagrama%20de%20caso%20de%20uso%20atualizado.png?raw=true)
 
 # Atores
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Atores2.png)
+| Atores  |  
+| ------------------- | 
+|  Cliente |  
+|  Departamento de vendas |
+|  Departamento de Product Key |
 
 # Hierarquia de processos
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Hierarquia%20dos%20processos%202.png)
+| Atores  |  Atividades  |
+| ------------------- | ------------------- |
+|  Cliente |  Cadastra email |
+|   |  Faz Pedido |
+|   | Paga Cobrança|
+| Departamento de Vendas | Atende Cobrança  |
+|  | Envia pedido para o Departamento de Product Key |
+| Departamento de Product Key | Cria chave de Produto |
+|  | Envia chave com recibo para email do Cliente  |  
 
 # Casos de uso
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Casos%20de%20Uso%20novo.png?raw=true)
+| Casos de Uso  |
+| ------------------- |
+| Cadastra email |
+| Faz Pedido |
+| Paga Cobrança|
+| Atende Cobrança  |
+| Envia pedido para o Departamento de Product Key |
+| Cria chave de Produto |
+| Envia chave com recibo para email do Cliente  | 
 
 # Dicionário
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Dicionario%201%202.png)
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Dicionario%202%202.png)
+| Atores                      | Descrição                                                                                                   |
+|-----------------------------|-------------------------------------------------------------------------------------------------------------|
+| Cliente                     | Pessoa Jurídica ou Física que gostaria de adquirir nosso Software.                                          |
+| Departamento de Vendas      | Departamento interno responsável pela Cobrança e gerenciamento de Pedidos.                                  |
+| Departamento de Product Key | Departamento que usa o Programa criado pela Dipert Softwares,que gera a chave de acesso ao nosso Antivírus. |
+
+
+| Processo                                              | Descriçao                                                                                                                        |
+|-------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
+| Cadastra o Email                                      | O sistema solicita o Email do Cliente                                                                                            |
+| Faz pedido                                            | O Cliente registra o seu Pedido                                                                                                  |
+| Paga Cobrança                                         | O Cliente paga a cobrança para que o produto possa ser gerado                                                                    |
+| Atende Cobrança                                       | Departamento de Vendas atende cobrança de pedido paga pelo Cliente                                                               |
+| Envia pedido para o Departamento de Product Key       | O Departamento de Vendas confirma o pagamento e envia o pedido de geração de chave de produto para o Departamento de Product Key |
+| Cria chave do produto                                 | O Departamento de Product Key gera a chave de produto de nosso antivírus e envia para o Departamento de Vendas                   |
+| Envia chave de produto e recibo para email do cliente | A chave e o recibo é enviada pelo Departamento de Product Key para o email do Cliente                                            |
 
