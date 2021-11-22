@@ -5,3 +5,13 @@
 
 ## Pagamento
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Diagrama%20detalhado%20cadastro%20e%20pagamento/Pagamento%20detalhado.png?raw=true)
+
+# João Vitor Lima Lipert
+
+## Aprovação do Pedido
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/dip/Aprovação%20do%20Pedido.png)
+
+# Eric Felipeli César Dias Pereira
+
+## Geração da Chave do Produto
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/dip/Screenshot_299.png)
