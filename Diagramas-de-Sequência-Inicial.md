@@ -9,6 +9,6 @@
 
 # Eric Felipeli César Dias Pereira
 ## Geração da Chave do Produto
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Screenshot_296.png)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/SEQUENCIA%20INICIAL.png)
 
 
