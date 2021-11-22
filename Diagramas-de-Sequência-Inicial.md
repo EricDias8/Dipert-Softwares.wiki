@@ -5,7 +5,7 @@
 
 # João Vitor Lima Lipert
 ## Aprovação do Pedido
-![](https://github.com/EricDias8/Dipert-Softwares/blob/main/dip/Screenshot_297.png)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Diagrama%20sequencia%20inicial/Diagrama%20inicial%20aprova%C3%A7%C3%A3o.png?raw=true)
 
 # Eric Felipeli César Dias Pereira
 ## Geração da Chave do Produto
