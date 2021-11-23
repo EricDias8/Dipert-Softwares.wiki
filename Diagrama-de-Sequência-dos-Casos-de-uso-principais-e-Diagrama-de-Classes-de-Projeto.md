@@ -6,6 +6,7 @@
 
 ## Pagamento
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Diagrama%20detalhado%20cadastro%20e%20pagamento/Pagamento%20detalhado.png?raw=true)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Diagrama%20detalhado%20cadastro%20e%20pagamento/diagrama%20de%20classe%20pagamento.png?raw=true)
 
 # João Vitor Lima Lipert
 
