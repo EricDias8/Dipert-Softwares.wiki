@@ -1,3 +1,5 @@
+[Enzo Ryo Maeda Kanbayshi](https://github.com/EricDias8/Dipert-Softwares/wiki/Diagrama-de-Sequ%C3%AAncia-dos-Casos-de-uso-principais-e-Diagrama-de-Classes-de-Projeto#enzo-ryo-maeda-kanbayashi)
+
 [Eric Felipeli César Dias Pereira](https://github.com/EricDias8/Dipert-Softwares/wiki/Diagrama-de-Sequ%C3%AAncia-dos-Casos-de-uso-principais-e-Diagrama-de-Classes-de-Projeto#eric-felipeli-c%C3%A9sar-dias-pereira)
 
 # Enzo Ryo Maeda Kanbayashi
