@@ -12,8 +12,10 @@
 
 ## Aprovação do Pedido
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/dip/Aprovação%20do%20Pedido.png)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/dip/Aprovação%20do%20Pedido%20Grandao.png)
 
 # Eric Felipeli César Dias Pereira
 
 ## Geração da Chave do Produto
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/dip/Screenshot_299.png)
+![](https://github.com/EricDias8/Dipert-Softwares/blob/main/dip/Screenshot_301.png)
