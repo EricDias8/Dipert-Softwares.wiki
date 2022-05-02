@@ -1,11 +1,3 @@
-[Enzo Ryo Maeda Kanbayshi](https://github.com/EricDias8/Dipert-Softwares/wiki/Diagrama-de-Sequ%C3%AAncia-dos-Casos-de-uso-principais-e-Diagrama-de-Classes-de-Projeto#enzo-ryo-maeda-kanbayashi)
-
-[João Vitor Lima Lipert](https://github.com/EricDias8/Dipert-Softwares/wiki/Diagrama-de-Sequ%C3%AAncia-dos-Casos-de-uso-principais-e-Diagrama-de-Classes-de-Projeto#jo%C3%A3o-vitor-lima-lipert)
-
-[Eric Felipeli César Dias Pereira](https://github.com/EricDias8/Dipert-Softwares/wiki/Diagrama-de-Sequ%C3%AAncia-dos-Casos-de-uso-principais-e-Diagrama-de-Classes-de-Projeto#eric-felipeli-c%C3%A9sar-dias-pereira)
-
-# Enzo Ryo Maeda Kanbayashi
-
 ## Cadastro
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Diagrama%20detalhado%20cadastro%20e%20pagamento/Diagrama%20de%20Sequencia%20Detalhado%20Cadastro.png?raw=true)
 ![](https://github.com/EricDias8/Dipert-Softwares/blob/main/Diagrama%20detalhado%20cadastro%20e%20pagamento/Diagrama%20de%20classe%20cadastro%20atualizado.png?raw=true)
